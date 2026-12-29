@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="1200" height="190" role="img" aria-label="Java 91.5%, Python 5.2%, CSS 1.8%, HTML 1.5%" font-family="Bahnschrift, 'DIN Alternate', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-<rect x="1" y="1" width="1198" height="188" rx="18" fill="#0B0F14" stroke="#24313D" stroke-width="2"/>
-<text x="54" y="69" font-size="20" fill="#9AA9B6">Share of code by size, across 3 public repositories</text>
-<clipPath id="c"><rect x="54" y="92.0" width="1092" height="18.0" rx="9.0"/></clipPath><g clip-path="url(#c)">
-<rect x="54.0" y="92.0" width="995.9" height="18.0" fill="#4FB9AC"/>
-<rect x="1052.9" y="92.0" width="53.3" height="18.0" fill="#F2A33A"/>
-<rect x="1109.1" y="92.0" width="17.1" height="18.0" fill="#7C8FE0"/>
-<rect x="1129.2" y="92.0" width="13.8" height="18.0" fill="#D9705F"/>
+<path d="M1 1H1173L1199 27V189H27L1 163Z" fill="#08080C" stroke="#33343F" stroke-width="2"/>
+<text x="54" y="69" font-size="20" fill="#A7A9B8">Share of code by size, across 3 public repositories</text>
+<clipPath id="c"><path d="M54 92.0H1146L1134 110.0H54Z"/></clipPath><g clip-path="url(#c)">
+<rect x="54.0" y="92.0" width="995.9" height="18.0" fill="#FCEE0A"/>
+<rect x="1052.9" y="92.0" width="53.3" height="18.0" fill="#00F0FF"/>
+<rect x="1109.1" y="92.0" width="17.1" height="18.0" fill="#FF003C"/>
+<rect x="1129.2" y="92.0" width="13.8" height="18.0" fill="#C04DFF"/>
 </g>
-<circle cx="61.0" cy="143.0" r="7.0" fill="#4FB9AC"/>
-<text x="76.0" y="150.0" font-size="22.0" fill="#E8EEF3">Java <tspan fill="#9AA9B6">91.5%</tspan></text>
-<circle cx="334.0" cy="143.0" r="7.0" fill="#F2A33A"/>
-<text x="349.0" y="150.0" font-size="22.0" fill="#E8EEF3">Python <tspan fill="#9AA9B6">5.2%</tspan></text>
-<circle cx="607.0" cy="143.0" r="7.0" fill="#7C8FE0"/>
-<text x="622.0" y="150.0" font-size="22.0" fill="#E8EEF3">CSS <tspan fill="#9AA9B6">1.8%</tspan></text>
-<circle cx="880.0" cy="143.0" r="7.0" fill="#D9705F"/>
-<text x="895.0" y="150.0" font-size="22.0" fill="#E8EEF3">HTML <tspan fill="#9AA9B6">1.5%</tspan></text>
+<path d="M59.0 135.0h10.0l-5.0 16.0h-10.0Z" fill="#FCEE0A"/>
+<text x="76.0" y="150.0" font-size="22.0" fill="#F2F2F5">Java <tspan fill="#A7A9B8">91.5%</tspan></text>
+<path d="M332.0 135.0h10.0l-5.0 16.0h-10.0Z" fill="#00F0FF"/>
+<text x="349.0" y="150.0" font-size="22.0" fill="#F2F2F5">Python <tspan fill="#A7A9B8">5.2%</tspan></text>
+<path d="M605.0 135.0h10.0l-5.0 16.0h-10.0Z" fill="#FF003C"/>
+<text x="622.0" y="150.0" font-size="22.0" fill="#F2F2F5">CSS <tspan fill="#A7A9B8">1.8%</tspan></text>
+<path d="M878.0 135.0h10.0l-5.0 16.0h-10.0Z" fill="#C04DFF"/>
+<text x="895.0" y="150.0" font-size="22.0" fill="#F2F2F5">HTML <tspan fill="#A7A9B8">1.5%</tspan></text>
 </svg>

@@ -14,9 +14,9 @@ EXCLUDE = {
     "PocketLora",                              # authorship to be confirmed
     USER,                                      # this repository
 }
-COLORS = {"Java": "#4FB9AC", "Python": "#F2A33A", "CSS": "#7C8FE0", "HTML": "#D9705F"}
-FALLBACK = ["#B58BD6", "#8FB573", "#C9B458", "#9AA9B6"]
-BG, LINE, TEXT, MUTED = "#0B0F14", "#24313D", "#E8EEF3", "#9AA9B6"
+COLORS = {"Java": "#FCEE0A", "Python": "#00F0FF", "CSS": "#FF003C", "HTML": "#C04DFF"}
+FALLBACK = ["#FF8A00", "#3DDC84", "#5B8CFF", "#A7A9B8"]
+BG, LINE, TEXT, MUTED = "#08080C", "#33343F", "#F2F2F5", "#A7A9B8"
 FONT = "Bahnschrift, 'DIN Alternate', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
 OUT = pathlib.Path(__file__).resolve().parent.parent / "assets"
 
@@ -53,9 +53,9 @@ def draw(langs, counted, width, height, pad, fs, cols):
     bar_w, bar_y, bar_h = width - 2 * pad, pad + fs * 1.9, fs * 0.9
     o = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" aria-label="{label}" font-family="{FONT}">',
-        f'<rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="18" fill="{BG}" stroke="{LINE}" stroke-width="2"/>',
+        f'<path d="M1 1H{width - 27}L{width - 1} 27V{height - 1}H27L1 {height - 27}Z" fill="{BG}" stroke="{LINE}" stroke-width="2"/>',
         f'<text x="{pad}" y="{pad + fs * 0.75:.0f}" font-size="{fs}" fill="{MUTED}">{note}</text>',
-        f'<clipPath id="c"><rect x="{pad}" y="{bar_y:.1f}" width="{bar_w}" height="{bar_h:.1f}" rx="{bar_h / 2:.1f}"/></clipPath><g clip-path="url(#c)">',
+        f'<clipPath id="c"><path d="M{pad} {bar_y:.1f}H{pad + bar_w}L{pad + bar_w - 12} {bar_y + bar_h:.1f}H{pad}Z"/></clipPath><g clip-path="url(#c)">',
     ]
     x = float(pad)
     for (_, size), color in zip(top, colors):
@@ -66,13 +66,13 @@ def draw(langs, counted, width, height, pad, fs, cols):
     for i, ((name, size), color) in enumerate(zip(top, colors)):
         cx = pad + (i % cols) * bar_w / cols
         cy = bar_y + bar_h + fs * 2 + (i // cols) * fs * 1.8
-        o.append(f'<circle cx="{cx + fs * 0.35:.1f}" cy="{cy - fs * 0.35:.1f}" r="{fs * 0.35:.1f}" fill="{color}"/>')
+        o.append(f'<path d="M{cx + fs * 0.25:.1f} {cy - fs * 0.75:.1f}h{fs * 0.5:.1f}l{-fs * 0.25:.1f} {fs * 0.8:.1f}h{-fs * 0.5:.1f}Z" fill="{color}"/>')
         o.append(f'<text x="{cx + fs * 1.1:.1f}" y="{cy:.1f}" font-size="{fs * 1.1:.1f}" fill="{TEXT}">{name} <tspan fill="{MUTED}">{size / total:.1%}</tspan></text>')
     return "\n".join(o) + "\n</svg>\n"
 
 
 if __name__ == "__main__":
     data, n = collect()
-    (OUT / "languages.svg").write_text(draw(data, n, 1200, 190, 54, 20, 4), encoding="utf-8")
-    (OUT / "languages-mobile.svg").write_text(draw(data, n, 720, 290, 48, 28, 2), encoding="utf-8")
+    (OUT / "languages.svg").write_text(draw(data, n, 1200, 190, 54, 20, 4), encoding="utf-8", newline="\n")
+    (OUT / "languages-mobile.svg").write_text(draw(data, n, 720, 290, 48, 28, 2), encoding="utf-8", newline="\n")
     print(n, "repositories:", data)

@@ -7,15 +7,22 @@
 
 I write Java and Python, and I'm working my way into security from the developer's side: build the thing, then work out how it breaks. What holds my attention is algorithmic complexity bugs, where an input is small, valid and still enough to stall a program.
 
-## Current focus
+<h2><img src="assets/h-focus.svg" height="32" alt="Current focus"></h2>
 
 - **Building:** [java-micro-fuzzer](https://github.com/adhistrange/java-micro-fuzzer), which breeds test inputs to look for worst-case behaviour in Java methods.
 - **Learning:** network reconnaissance with Nmap and its scripting engine.
 - **Researching:** how the shape of an input, not only its size, drives run time in library code.
 
-## Projects
+<h2><img src="assets/h-projects.svg" height="32" alt="Projects"></h2>
 
-### [java-micro-fuzzer](https://github.com/adhistrange/java-micro-fuzzer)
+<h3>
+<a href="https://github.com/adhistrange/java-micro-fuzzer">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/p-fuzzer-mobile.svg">
+  <img src="assets/p-fuzzer.svg" width="100%" alt="java-micro-fuzzer">
+</picture>
+</a>
+</h3>
 
 A genetic algorithm that evolves method inputs towards slow, memory-hungry executions. It keeps the fittest inputs, breeds the rest, and injects new ones when the population gets too similar.
 
@@ -29,27 +36,45 @@ A genetic algorithm that evolves method inputs towards slow, memory-hungry execu
 **Stack:** Java 17, Spring Boot, ASM, Vaadin, JUnit 5<br>
 **Status:** prototype. The evolution engine and bytecode agent are written; the execution harness and detector are next.
 
-### [task-habit-manager](https://github.com/adhistrange/task-habit-manager)
+<h3>
+<a href="https://github.com/adhistrange/task-habit-manager">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/p-tasks-mobile.svg">
+  <img src="assets/p-tasks.svg" width="100%" alt="task-habit-manager">
+</picture>
+</a>
+</h3>
 
 A task and habit tracker in two parts: a REST API and a desktop client that talks to it over HTTP.
 
 **Stack:** Java 17, Spring Boot, JPA, SQLite, JavaFX<br>
 **Status:** scaffold. The API covers create, read, update and delete for tasks and habits.
 
-### [Ai-planner](https://github.com/adhistrange/Ai-planner)
+<h3>
+<a href="https://github.com/adhistrange/Ai-planner">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/p-planner-mobile.svg">
+  <img src="assets/p-planner.svg" width="100%" alt="Ai-planner">
+</picture>
+</a>
+</h3>
 
 Turns a city, budget and list of interests into a day-by-day travel plan using an open-weight language model.
 
 **Stack:** Python, Flask, Streamlit, OpenRouter
 
-## Security interests
+<h2><img src="assets/h-security.svg" height="32" alt="Security interests"></h2>
 
-- **Vulnerability research:** inefficient algorithmic complexity ([CWE-407](https://cwe.mitre.org/data/definitions/407.html)) and finding it with fuzzing.
-- **Application security:** untrusted input, from REST endpoints to model output rendered as HTML.
-- **Penetration testing and red teaming:** learning the workflow from reconnaissance upwards.
-- **AI and security automation:** where search and language models can take over repetitive testing.
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/security-mobile.svg">
+  <img src="assets/security.svg" width="100%" alt="Vulnerability research: algorithmic complexity bugs, found by fuzzing. Application security: untrusted input, from REST endpoints to model output. Pentesting and red teaming: learning the workflow, from reconnaissance upwards. AI and security automation: search and language models for repetitive testing.">
+</picture>
+</p>
 
-## Toolbox
+The bug class behind the fuzzer: [CWE-407, inefficient algorithmic complexity](https://cwe.mitre.org/data/definitions/407.html).
+
+<h2><img src="assets/h-toolbox.svg" height="32" alt="Toolbox"></h2>
 
 Everything here appears in my own work.
 
@@ -110,9 +135,14 @@ Everything here appears in my own work.
 </picture>
 </p>
 
-## Connect
+<h2><img src="assets/h-connect.svg" height="32" alt="Connect"></h2>
 
-Questions, ideas or a bug in something I wrote: [open an issue](https://github.com/adhistrange/adhistrange/issues) or [browse my repositories](https://github.com/adhistrange?tab=repositories).
+Questions, ideas or a bug in something I wrote? Start here.
+
+<p>
+<a href="https://github.com/adhistrange/adhistrange/issues"><img src="assets/b-issue.svg" height="56" alt="Open an issue"></a>
+<a href="https://github.com/adhistrange?tab=repositories"><img src="assets/b-repos.svg" height="56" alt="Browse my repositories"></a>
+</p>
 
 <p>
 <picture>

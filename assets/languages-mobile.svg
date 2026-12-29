@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" width="720" height="290" role="img" aria-label="Java 91.5%, Python 5.2%, CSS 1.8%, HTML 1.5%" font-family="Bahnschrift, 'DIN Alternate', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<rect x="1" y="1" width="718" height="288" rx="18" fill="#0B0F14" stroke="#24313D" stroke-width="2"/>
+<text x="48" y="69" font-size="28" fill="#9AA9B6">Share of code by size, across 3 public repositories</text>
+<clipPath id="c"><rect x="48" y="101.2" width="624" height="25.2" rx="12.6"/></clipPath><g clip-path="url(#c)">
+<rect x="48.0" y="101.2" width="567.8" height="25.2" fill="#4FB9AC"/>
+<rect x="618.8" y="101.2" width="29.1" height="25.2" fill="#F2A33A"/>
+<rect x="650.9" y="101.2" width="8.5" height="25.2" fill="#7C8FE0"/>
+<rect x="662.4" y="101.2" width="6.6" height="25.2" fill="#D9705F"/>
+</g>
+<circle cx="57.8" cy="172.6" r="9.8" fill="#4FB9AC"/>
+<text x="78.8" y="182.4" font-size="30.8" fill="#E8EEF3">Java <tspan fill="#9AA9B6">91.5%</tspan></text>
+<circle cx="369.8" cy="172.6" r="9.8" fill="#F2A33A"/>
+<text x="390.8" y="182.4" font-size="30.8" fill="#E8EEF3">Python <tspan fill="#9AA9B6">5.2%</tspan></text>
+<circle cx="57.8" cy="223.0" r="9.8" fill="#7C8FE0"/>
+<text x="78.8" y="232.8" font-size="30.8" fill="#E8EEF3">CSS <tspan fill="#9AA9B6">1.8%</tspan></text>
+<circle cx="369.8" cy="223.0" r="9.8" fill="#D9705F"/>
+<text x="390.8" y="232.8" font-size="30.8" fill="#E8EEF3">HTML <tspan fill="#9AA9B6">1.5%</tspan></text>
+</svg>
